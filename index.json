@@ -1,8 +1,8 @@
 {
   "$schema": "qa-reports-index/v1",
   "main": {
-    "sha": "28731ee3a194ed5cc4ec3979436fe8e217b11a61",
-    "written_at": "2026-11-03T18:48:16.122Z"
+    "sha": "3c4d9a7ccd3c1c2cc86076ba063d4e360c100978",
+    "written_at": "2026-12-09T11:59:21.151Z"
   },
   "pr": {
     "2626": {
